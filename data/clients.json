@@ -1,0 +1,10 @@
+{
+  "clients": [
+    {
+      "id": 1,
+      "role": "man",
+      "bio": "",
+      "image": "/images/clients/1763300077978-741913921.jpg"
+    }
+  ]
+}

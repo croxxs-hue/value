@@ -1,0 +1,11 @@
+{
+  "team": [
+    {
+      "id": 5,
+      "name": "utkarsh",
+      "role": "role/pos",
+      "bio": "short bio",
+      "image": "/images/team/1763300302530-741640343.jpg"
+    }
+  ]
+}
